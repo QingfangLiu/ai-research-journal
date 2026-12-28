@@ -8,6 +8,7 @@ This repo is public.
 
 - No unpublished work, internal information, secrets or personal data.
   Paper PDFs stay local; link to the online source.
+- Name PDFs `year-firstauthor-short-title.pdf`, lowercase with hyphens.
 - Don't write my takes or journal entries unless asked.
 - Check a paper's title and link before adding it.
 - Before editing code or changing the repo structure, report the plan
