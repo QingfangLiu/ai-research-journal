@@ -1,0 +1,4 @@
+# Paper PDFs stay local
+reading/**/*.pdf
+
+.DS_Store

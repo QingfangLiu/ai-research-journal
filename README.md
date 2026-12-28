@@ -1,0 +1,9 @@
+# AI Research Journal
+
+A place to track what I'm learning in AI research: papers I read, small experiments, and reflections.
+
+## Questions I'm chasing
+
+- [What is the definition of AI agency?](reading/ai-agency/papers.md)
+
+*This is a personal learning repo. Views are my own and don't represent my employer.*
