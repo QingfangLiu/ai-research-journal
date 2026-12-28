@@ -16,3 +16,6 @@
 - [Improving Retrieval-Augmented Generation in Medicine with Iterative Follow-up Questions](https://arxiv.org/abs/2408.00727) (Xiong et al., 2025)
   - PSB 2025, a smaller specialized venue
   - Follow-up to the MedRAG paper above
+- [Data-Centric Perspectives on Agentic Retrieval-Augmented Generation: A Survey](https://aclanthology.org/2026.findings-acl.78/) (Deng et al., 2026)
+  - Findings of ACL 2026
+  - Why it's here: a data-centric angle on the question; about agentic RAG in general, not only medicine
