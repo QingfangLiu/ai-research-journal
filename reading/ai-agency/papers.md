@@ -20,6 +20,7 @@ Angles to think about, especially if I study this for a specific topic:
 - [Cognitive Architectures for Language Agents](https://arxiv.org/abs/2309.02427) (Sumers et al., 2024)
   - More focused on language agents (cf. AI agents in general)
   - Shunyu Yao and Tom Griffiths are both authors
+  - [2025 TMLR Outstanding Certification finalist](https://blog.tmlr.org/2025/announcing-the-2025-tmlr-outstanding-certification/)
 - [AI Agents That Matter](https://arxiv.org/abs/2407.01502) (Kapoor et al., 2025)
 - [The Term 'Agent' Has Been Diluted Beyond Utility and Requires Redefinition](https://arxiv.org/abs/2508.05338) (Bent, 2025)
   - Proposes minimum requirements to be considered an agent, then five dimensions
